@@ -1,4 +1,4 @@
-# Student Management System
+8# Student Management System
 
 ## 📌 Project Overview
 
@@ -22,9 +22,8 @@ The system aims to reduce manual paperwork, improve data accuracy, and make stud
 - Organized Student Database
 
 ## 🛠️ Technologies Used
-- [Add your programming language]
-- [Add your database]
-- [Add your frontend technology]
+- Python language 
+- Students details dataset 
 
 ## 🚀 Conclusion
 
